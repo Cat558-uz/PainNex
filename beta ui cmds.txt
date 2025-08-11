@@ -1,13 +1,4 @@
-local allowedUsers = {
-    ["kit_cynALT"] = true,
-    ["MAYCONPRO54"] = true,
-    ["BK_FAXBR"] = true
-}
-
-local playerName = game:GetService("Players").LocalPlayer.Name
-
-if allowedUsers[playerName] then
-    -- Executa WindUI
+  -- Executa WindUI
     local WindUI = loadstring(game:HttpGet("https://github.com/Footagesus/WindUI/releases/latest/download/main.lua"))()
 
 local Window = WindUI:CreateWindow({
@@ -279,5 +270,3 @@ Tab:Button({
 Window:SetBackgroundImage("rbxassetid://0")
 Window:SetBackgroundImageTransparency(0.2)
     
-
-end
